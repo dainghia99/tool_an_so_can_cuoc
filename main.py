@@ -5,9 +5,9 @@ OUTPUT_FILE = "ketqua.csv"
 
 def mask_phone(number: str) -> str:
     number = number.replace("\ufeff", "").strip()
-    number = "0" + number
+    if not number.startswith("0"):
+        number = "0" + number
     return number[:3] + "******" + number[-3:]
-
 
 with open(INPUT_FILE, newline="", encoding="utf-8-sig") as infile, \
      open(OUTPUT_FILE, "w", newline="", encoding="utf-8") as outfile:
