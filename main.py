@@ -21,4 +21,4 @@ with open(INPUT_FILE, newline="", encoding="utf-8-sig") as infile, \
         masked = mask_phone(row[0])
         writer.writerow([masked])
 
-print("✅ Hoàn tất! File đã ẩn số được lưu tại:", OUTPUT_FILE)
+print("Hoàn tất! File đã ẩn số được lưu tại:", OUTPUT_FILE)
