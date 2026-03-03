@@ -1,7 +1,7 @@
 import csv
 
 INPUT_FILE = "data.csv"
-OUTPUT_FILE = "output_masked.csv"
+OUTPUT_FILE = "ketqua.csv"
 
 def mask_phone(number: str) -> str:
     number = number.replace("\ufeff", "").strip()
